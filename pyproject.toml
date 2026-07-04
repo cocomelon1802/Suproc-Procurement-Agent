@@ -1,0 +1,9 @@
+[project]
+name = "suproc-agent-assignment"
+version = "0.1.0"
+description = "Local Suproc-style agentic search, matching, validation, and approval-gating assignment."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,22 @@
+{
+  "interpreted_business_requirement": {
+    "objective": "Find titanium medical implant suppliers",
+    "entity_type": "supplier",
+    "hard_constraints": {
+      "locations": ["Karnataka", "Tamil Nadu", "Kerala", "Andhra Pradesh", "Telangana"],
+      "certifications": ["ISO_13485"],
+      "minimum_capacity": 50000,
+      "maximum_delivery_days": 7,
+      "product_terms": ["titanium", "medical implant"]
+    },
+    "requested_results": 4
+  },
+  "recommended_matches": [],
+  "missing_information": ["some dataset records are missing required certifications"],
+  "risks_or_uncertainties": ["Insufficient valid suppliers: 0 matched after filtering; 2 dataset records failed hard constraints."],
+  "recommended_next_action": "No valid matches found. Review constraints or add more supplier data before outreach.",
+  "draft_outreach_message": "No outreach drafted because no valid dataset-backed match is available.",
+  "validation_status": {"valid": true, "issues": []},
+  "human_approval_required": true,
+  "status": "Awaiting user approval"
+}

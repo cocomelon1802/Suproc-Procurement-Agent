@@ -1,0 +1,49 @@
+{
+  "interpreted_business_requirement": {
+    "objective": "Find biodegradable container packaging suppliers",
+    "entity_type": "supplier",
+    "hard_constraints": {
+      "locations": ["Karnataka", "Tamil Nadu", "Kerala", "Andhra Pradesh", "Telangana"],
+      "certifications": ["food_grade"],
+      "minimum_capacity": 10000,
+      "maximum_delivery_days": 30,
+      "product_terms": ["biodegradable", "container", "packaging"]
+    },
+    "preferences": {"sustainable_materials": true, "startup_friendly": true},
+    "requested_results": 3
+  },
+  "plan_followed": [
+    "Search supplier records by category, capability and location",
+    "Inspect capabilities, certifications, capacity, availability and reputation",
+    "Filter records that fail hard requirements",
+    "Rank remaining records with transparent score weights",
+    "Validate every recommendation against the dataset",
+    "Correct invalid recommendations up to three times",
+    "Prepare final response and draft outreach while waiting for human approval"
+  ],
+  "recommended_matches": [
+    {
+      "entity_id": "SUP-101",
+      "name": "EcoServe Packs",
+      "score": {"product_or_skill_relevance": 30, "location_suitability": 20, "hard_constraint_compliance": 25, "availability_or_capacity": 15, "reputation": 9, "total": 99},
+      "evidence": ["Location evidence: Bengaluru, Karnataka.", "Certifications: food_grade, ISO_22000.", "Capacity: 18000 units.", "Delivery time: 21 days."]
+    },
+    {
+      "entity_id": "SUP-103",
+      "name": "Malabar BioWare",
+      "score": {"product_or_skill_relevance": 30, "location_suitability": 20, "hard_constraint_compliance": 25, "availability_or_capacity": 15, "reputation": 9, "total": 99},
+      "evidence": ["Location evidence: Kochi, Kerala.", "Certifications: food_grade.", "Capacity: 12000 units.", "Delivery time: 24 days."]
+    },
+    {
+      "entity_id": "SUP-102",
+      "name": "GreenLeaf Moulded Fibre",
+      "score": {"product_or_skill_relevance": 30, "location_suitability": 20, "hard_constraint_compliance": 25, "availability_or_capacity": 15, "reputation": 9, "total": 99},
+      "evidence": ["Location evidence: Coimbatore, Tamil Nadu.", "Certifications: food_grade, FSSAI_packaging.", "Capacity: 25000 units.", "Delivery time: 28 days."]
+    }
+  ],
+  "missing_information": ["some dataset records are missing required certifications", "some dataset records are missing capacity_units"],
+  "recommended_next_action": "Send a procurement enquiry to SUP-101, SUP-103, SUP-102 after user approval.",
+  "validation_status": {"valid": true, "issues": []},
+  "human_approval_required": true,
+  "status": "Awaiting user approval"
+}
