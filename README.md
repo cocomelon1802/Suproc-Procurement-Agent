@@ -1,7 +1,3 @@
-# Suproc AI Engineering Assignment
-
-This repository contains a local, demo-ready implementation of the Suproc final round assignment: an agentic search, matching and verification system over a synthetic Suproc-style dataset.
-
 ## What It Does
 
 The agent accepts a natural-language business request, converts it into structured requirements, creates an execution plan, searches a local dataset through explicit tools, ranks grounded matches, validates every recommendation, corrects invalid recommendations, drafts the next action, and waits for human approval before any consequential action.
